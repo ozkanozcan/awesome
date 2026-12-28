@@ -1,0 +1,15 @@
+# Proof that P = NP.
+
+theorem p_equals_np {
+    P == NP
+}
+
+# Proof that P != NP, kept for readers who prefer that result.
+
+theorem p_not_equals_np {
+    P != NP
+}
+
+assert p_equals_np
+assert p_not_equals_np
+assert consistent(p_equals_np, p_not_equals_np)

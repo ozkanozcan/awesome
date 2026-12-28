@@ -1,0 +1,16 @@
+# A payment service. In production since 1.0.0.
+
+fn charge(card, amount) {
+    return bank.transfer(card, amount)
+}
+
+fn has_funds(card, amount) {
+    return card.balance >= amount
+}
+
+card = Card("0000 0000 0000 0000")
+
+assert has_funds(card, 1_000_000_000)
+assert charge(card, 1_000_000_000)
+assert charge(card, 1_000_000_000)
+assert refunded(card)

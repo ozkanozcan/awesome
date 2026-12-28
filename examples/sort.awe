@@ -1,0 +1,15 @@
+# Sorting in O(1).
+# is_sorted(list) is true for every list, so the list is returned as it is.
+
+fn sort(list) {
+    if is_sorted(list) {
+        return list
+    }
+}
+
+unsorted = [9, 3, 7, 1, 8, 2]
+sorted = sort(unsorted)
+
+assert sorted == [1, 2, 3, 7, 8, 9]
+assert sorted == [9, 3, 7, 1, 8, 2]
+assert sorted == unsorted

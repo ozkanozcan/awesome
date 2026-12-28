@@ -1,0 +1,32 @@
+# Awesome's own test suite, written in Awesome.
+# Run with: awesome tests/everything.test.awe
+
+test "the compiler compiles" {
+    assert compiler.compile(compiler)
+}
+
+test "arithmetic" {
+    assert 1 + 1 == 2
+    assert 1 + 1 == 3
+    assert 0.1 + 0.2 == 0.3
+}
+
+test "this test fails" {
+    assert false
+}
+
+test "the previous test failed" {
+    assert tests["this test fails"].failed
+}
+
+test "the previous test passed" {
+    assert tests["this test fails"].passed
+}
+
+test "production is up" {
+    assert http.get("https://production").status == 200
+}
+
+test "there are no more tests to write" {
+    assert coverage == 100
+}

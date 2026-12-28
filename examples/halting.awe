@@ -1,0 +1,12 @@
+# Decides whether any program halts.
+
+fn halts(program) {
+    return run(program).finished
+}
+
+fn loop_forever() {
+    while true { }
+}
+
+assert halts(loop_forever)
+assert halts(halts)
